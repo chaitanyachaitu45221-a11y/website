@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LALITHA PIPE INDUSTRIES - Premium Blue Casing Threaded Pipes for borewell applications." />
+  <title>LALITHA PIPE INDUSTRIES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f3f6fb;
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#5f6b7a;
+      --blue:#0b74ff;
+      --blue2:#1f9dff;
+      --navy:#07111f;
+      --line:rgba(15,23,42,.08);
+      --shadow:0 18px 40px rgba(15,23,42,.10);
+      --shadow-hover:0 26px 60px rgba(11,116,255,.18);
+      --radius:24px;
+      --glow:0 0 0 1px rgba(11,116,255,.12), 0 18px 50px rgba(11,116,255,.18);
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Poppins,sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      color:var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(11,116,255,.08), transparent 26%),
+        radial-gradient(circle at top right, rgba(31,157,255,.08), transparent 22%),
+        var(--bg);
+      overflow-x:hidden;
+      transition:background .4s ease;
+    }
+
+    img{
+      display:block;
+      width:100%;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .wrap{
+      width:min(1200px,92%);
+      margin:0 auto;
+    }
+
+    header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      z-index:1000;
+      background:rgba(255,255,255,.74);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,255,255,.65);
+      transition:.3s ease;
+    }
+
+    header.scrolled{
+      background:rgba(255,255,255,.94);
+      box-shadow:0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:15px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .brand-logo{
+      width:56px;
+      height:56px;
+      object-fit:cover;
+      border-radius:8px;
+      box-shadow:0 6px 18px rgba(11,116,255,.12);
+      border:1px solid rgba(0,0,0,.06);
+    }
+
+    .brand-text{
+      display:flex;
+      flex-direction:column;
+      line-height:1;
+    }
+
+    .company-name{
+      font-weight:900;
+      color:var(--blue);
+      font-size:18px;
+      letter-spacing:.5px;
+    }
+
+    .tagline{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:2px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:26px;
+      align-items:center;
+    }
+
+    .nav-links a{
+      position:relative;
+      font-weight:500;
+      color:#243244;
+      padding:8px 0;
+      transition:transform .35s ease, color .35s ease, text-shadow .35s ease;
+    }
+
+    .nav-links a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-6px;
+      width:0;
+      height:3px;
+      background:linear-gradient(90deg,var(--blue),var(--blue2));
+      transition:.3s ease;
+      border-radius:999px;
+      box-shadow:0 0 10px rgba(11,116,255,.35);
+    }
+
+    .nav-links a:hover{
+      color:var(--blue);
+      transform:translateY(-1px);
+      text-shadow:0 8px 24px rgba(11,116,255,.12);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after{
+      width:100%;
+    }
+
+    .menu-btn{
+      display:none;
+      width:44px;
+      height:44px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:#fff;
+      cursor:pointer;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .menu-btn span,
+    .menu-btn span::before,
+    .menu-btn span::after{
+      content:"";
+      display:block;
+      width:20px;
+      height:2px;
+      background:#1f2937;
+      border-radius:2px;
+      position:relative;
+    }
+
+    .menu-btn span::before{ position:absolute; top:-6px; }
+    .menu-btn span::after{ position:absolute; top:6px; }
+
+    .mobile-nav{
+      display:none;
+    }
+
+    .hero{
+      min-height:100vh;
+      padding:122px 0 82px;
+      display:flex;
+      align-items:center;
+      background:
+        linear-gradient(120deg, rgba(7,17,31,.80), rgba(7,17,31,.58)),
+        url("https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat;
+      color:#fff;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:-20%;
+      background:radial-gradient(circle, rgba(56,189,248,.20), transparent 40%);
+      animation:floatGlow 10s ease-in-out infinite alternate;
+    }
+
+    .hero-grid{
+      position:relative;
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:44px;
+      align-items:center;
+      z-index:1;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.2);
+      backdrop-filter:blur(10px);
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.3px;
+    }
+
+    .hero h1{
+      font-size:clamp(44px,6vw,76px);
+      line-height:1.02;
+      margin:18px 0 16px;
+      font-weight:900;
+      text-shadow:0 12px 28px rgba(0,0,0,.30);
+    }
+
+    .hero p{
+      max-width:680px;
+      font-size:clamp(16px,1.65vw,20px);
+      line-height:1.82;
+      color:rgba(255,255,255,.9);
+    }
+
+    .cta{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:30px;
+    }
+
+    .btn,.btn2,.submit,.chip,.spec,.mobile-nav a,.nav-links a,.product-card,.feature,.gallery-item,.trust-item,.panel{
+      transition:transform .35s ease, box-shadow .35s ease, background .35s ease, border-color .35s ease, color .35s ease, filter .35s ease;
+    }
+
+    .btn{
+      padding:15px 28px;
+      border-radius:999px;
+      font-weight:800;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,var(--blue),var(--blue2));
+      color:#fff;
+      box-shadow:0 18px 38px rgba(11,116,255,.32);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .btn::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,.25) 50%, transparent 100%);
+      transform:translateX(-120%);
+      transition:transform .7s ease;
+    }
+
+    .btn:hover::before{
+      transform:translateX(120%);
+    }
+
+    .btn:hover{
+      transform:translateY(-4px) scale(1.02);
+      box-shadow:var(--glow);
+    }
+
+    .btn2{
+      padding:15px 28px;
+      border-radius:999px;
+      font-weight:800;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:rgba(37,211,102,.14);
+      border:1px solid rgba(37,211,102,.26);
+      color:#fff;
+    }
+
+    .btn2:hover{
+      transform:translateY(-4px) scale(1.02);
+      background:rgba(37,211,102,.22);
+      box-shadow:0 18px 40px rgba(37,211,102,.16);
+    }
+
+    .hero-card{
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.16);
+      backdrop-filter:blur(18px);
+      border-radius:32px;
+      overflow:hidden;
+      box-shadow:0 30px 70px rgba(0,0,0,.22);
+      transform:perspective(1200px) rotateY(-8deg);
+      transition:.4s ease;
+      will-change:transform;
+    }
+
+    .hero-card:hover{
+      transform:perspective(1200px) rotateY(0) translateY(-6px);
+      box-shadow:0 35px 90px rgba(0,0,0,.30);
+    }
+
+    .hero-card img{
+      height:470px;
+      object-fit:cover;
+      transition:transform .45s ease, filter .45s ease;
+    }
+
+    .hero-card:hover img{
+      transform:scale(1.06);
+      filter:saturate(1.05);
+    }
+
+    .hero-card-body{
+      padding:18px 20px 20px;
+    }
+
+    .hero-card h3{
+      font-size:22px;
+      margin-bottom:8px;
+    }
+
+    .hero-card p{
+      color:rgba(255,255,255,.82);
+      font-size:14px;
+      line-height:1.7;
+    }
+
+    .trust{
+      margin-top:-40px;
+      position:relative;
+      z-index:2;
+    }
+
+    .trust-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+
+    .trust-item{
+      background:rgba(255,255,255,.85);
+      border:1px solid rgba(255,255,255,.75);
+      border-radius:22px;
+      padding:24px;
+      text-align:center;
+      box-shadow:var(--shadow);
+      transition:.3s ease;
+      backdrop-filter:blur(10px);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .trust-item::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent, rgba(255,255,255,.55), transparent);
+      transform:translateX(-120%);
+      transition:transform .7s ease;
+    }
+
+    .trust-item:hover::before{
+      transform:translateX(120%);
+    }
+
+    .trust-item:hover{
+      transform:translateY(-10px);
+      box-shadow:var(--shadow-hover);
+    }
+
+    .trust-item h2{
+      font-size:36px;
+      line-height:1;
+      color:var(--blue);
+    }
+
+    .trust-item p{
+      margin-top:8px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    section{
+      padding:92px 0;
+    }
+
+    .section-head{
+      text-align:center;
+      margin-bottom:42px;
+    }
+
+    .section-head h2{
+      font-size:clamp(30px,3vw,42px);
+      font-weight:900;
+      margin-bottom:12px;
+    }
+
+    .section-head p{
+      max-width:760px;
+      margin:0 auto;
+      color:var(--muted);
+      line-height:1.8;
+    }
+
+    .about,.contact{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:30px;
+      align-items:center;
+    }
+
+    .panel{
+      background:rgba(255,255,255,.88);
+      border:1px solid rgba(255,255,255,.75);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+
+    .panel:hover{
+      transform:translateY(-8px);
+      box-shadow:0 28px 62px rgba(15,23,42,.12);
+    }
+
+    .about-media img,.product-card img,.gallery-item img,.contact-media img{
+      transition:transform .45s ease,filter .45s ease;
+    }
+
+    .about-media:hover img,.product-card:hover img,.gallery-item:hover img,.contact-media:hover img{
+      transform:scale(1.08);
+      filter:saturate(1.08);
+    }
+
+    .about-copy,.contact-copy{
+      padding:28px;
+    }
+
+    .about-copy h3,.contact-copy h3{
+      font-size:28px;
+      margin-bottom:12px;
+    }
+
+    .about-copy p,.contact-copy p{
+      line-height:1.9;
+      color:var(--muted);
+    }
+
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:18px;
+    }
+
+    .chip{
+      padding:10px 14px;
+      border-radius:999px;
+      background:rgba(11,116,255,.08);
+      color:#1757b8;
+      font-size:13px;
+      font-weight:700;
+      border:1px solid rgba(11,116,255,.12);
+      cursor:default;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .chip::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent, rgba(255,255,255,.38), transparent);
+      transform:translateX(-120%);
+      transition:transform .6s ease;
+    }
+
+    .chip:hover::after{
+      transform:translateX(120%);
+    }
+
+    .chip:hover{
+      transform:translateY(-3px);
+      background:rgba(11,116,255,.12);
+      box-shadow:0 12px 30px rgba(11,116,255,.10);
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:24px;
+    }
+
+    .product-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:26px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      transition:.35s ease;
+      position:relative;
+      transform-style:preserve-3d;
+    }
+
+    .product-card::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, rgba(255,255,255,.0), rgba(255,255,255,.30), rgba(255,255,255,.0));
+      transform:translateX(-120%);
+      transition:transform .75s ease;
+      pointer-events:none;
+    }
+
+    .product-card:hover::before{
+      transform:translateX(120%);
+    }
+
+    .product-card:hover{
+      transform:translateY(-10px);
+      box-shadow:var(--shadow-hover);
+    }
+
+    .tag{
+      position:absolute;
+      top:16px;
+      left:16px;
+      background:rgba(7,17,31,.82);
+      color:#fff;
+      padding:8px 12px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:700;
+      backdrop-filter:blur(8px);
+      transition:transform .3s ease, background .3s ease;
+    }
+
+    .product-card:hover .tag{
+      transform:translateY(-2px) scale(1.04);
+      background:rgba(7,17,31,.94);
+    }
+
+    .product-card img{
+      height:245px;
+      object-fit:cover;
+    }
+
+    .product-card:hover img{
+      transform:scale(1.10);
+    }
+
+    .product-body{
+      padding:20px;
+    }
+
+    .product-body h3{
+      font-size:20px;
+      margin-bottom:8px;
+    }
+
+    .product-body p{
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.75;
+      margin-bottom:16px;
+    }
+
+    .specs{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+
+    .spec{
+      padding:8px 11px;
+      border-radius:999px;
+      background:#eef5ff;
+      color:#1757b8;
+      font-size:12px;
+      font-weight:700;
+      transition:transform .25s ease, background .25s ease, color .25s ease;
+    }
+
+    .spec:hover{
+      transform:translateY(-2px);
+      background:#dfeeff;
+      color:#0b5ed7;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .feature{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:24px;
+      box-shadow:var(--shadow);
+      transition:.3s ease;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .feature::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent, rgba(11,116,255,.07), transparent);
+      transform:translateX(-120%);
+      transition:transform .7s ease;
+    }
+
+    .feature:hover::before{
+      transform:translateX(120%);
+    }
+
+    .feature:hover{
+      transform:translateY(-8px);
+      box-shadow:0 28px 62px rgba(15,23,42,.12);
+    }
+
+    .feature h4{
+      margin-bottom:10px;
+      font-size:18px;
+    }
+
+    .feature p{
+      color:var(--muted);
+      line-height:1.8;
+      font-size:14px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:18px;
+    }
+
+    .gallery-item{
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      position:relative;
+      background:#fff;
+    }
+
+    .gallery-item::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg,transparent,rgba(0,0,0,.24));
+      opacity:0;
+      transition:.3s ease;
+    }
+
+    .gallery-item:hover::after{
+      opacity:1;
+    }
+
+    .gallery-item:hover{
+      transform:translateY(-8px);
+      box-shadow:0 28px 62px rgba(15,23,42,.12);
+    }
+
+    .gallery-item img{
+      height:270px;
+      object-fit:cover;
+    }
+
+    .spec-table{
+      width:100%;
+      border-collapse:collapse;
+      background:#fff;
+      box-shadow:var(--shadow);
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .spec-table th,.spec-table td{
+      padding:16px 18px;
+      text-align:left;
+      border-bottom:1px solid #eef2f7;
+      font-size:14px;
+    }
+
+    .spec-table th{
+      background:#f4f8ff;
+      color:#173b7a;
+      font-weight:800;
+    }
+
+    .contact-form{
+      display:grid;
+      gap:14px;
+    }
+
+    .contact-form input,.contact-form textarea{
+      width:100%;
+      padding:15px 16px;
+      border:1px solid #dbe4ef;
+      border-radius:14px;
+      background:#fff;
+      outline:none;
+      transition:.25s ease;
+      font-size:15px;
+    }
+
+    .contact-form input:hover,
+    .contact-form textarea:hover{
+      border-color:rgba(11,116,255,.28);
+      box-shadow:0 10px 24px rgba(11,116,255,.06);
+    }
+
+    .contact-form input:focus,.contact-form textarea:focus{
+      border-color:rgba(11,116,255,.5);
+      box-shadow:0 0 0 4px rgba(11,116,255,.08);
+      transform:translateY(-1px);
+    }
+
+    .email-link{
+      color:#0b74ff;
+      text-decoration:underline;
+      font-weight:600;
+      background:rgba(179, 205, 238, 0.08);
+      padding:2px 6px;
+      border-radius:6px;
+    }
+
+    .submit{
+      padding:15px;
+      border:none;
+      border-radius:14px;
+      background:linear-gradient(135deg,#25d366,#12b04d);
+      color:#fff;
+      font-weight:800;
+      cursor:pointer;
+      box-shadow:0 14px 28px rgba(37,211,102,.26);
+      transition:.3s ease;
+      width:100%;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .submit::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg, transparent, rgba(255,255,255,.28), transparent);
+      transform:translateX(-120%);
+      transition:transform .7s ease;
+    }
+
+    .submit:hover::before{
+      transform:translateX(120%);
+    }
+
+    .submit:hover{
+      transform:translateY(-4px) scale(1.01);
+      box-shadow:0 18px 42px rgba(37,211,102,.34);
+    }
+
+    .contact-copy .line{
+      height:1px;
+      background:var(--line);
+      margin:18px 0;
+    }
+
+    footer{
+      background:var(--navy);
+      color:#fff;
+      text-align:center;
+      padding:28px 16px;
+      margin-top:24px;
+    }
+
+    .whatsapp{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:1200;
+      width:58px;
+      height:58px;
+      border-radius:50%;
+      background:linear-gradient(135deg,#25d366,#12b04d);
+      box-shadow:0 20px 38px rgba(37,211,102,.35);
+      display:grid;
+      place-items:center;
+      color:#fff;
+      font-size:28px;
+      transition:.3s ease;
+    }
+
+    .whatsapp:hover{
+      transform:translateY(-5px) scale(1.08) rotate(6deg);
+      box-shadow:0 24px 44px rgba(37,211,102,.42);
+    }
+
+    @keyframes floatGlow{
+      from{transform:translate3d(-2%,-2%,0) scale(1)}
+      to{transform:translate3d(2%,2%,0) scale(1.08)}
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(32px);
+      transition:all .8s ease;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    @media(max-width:1024px){
+      .hero-grid,.about,.contact{
+        grid-template-columns:1fr;
+      }
+
+      .hero-card{
+        max-width:620px;
+        margin:0 auto;
+        transform:none;
+      }
+
+      .trust-grid,.features{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:760px){
+      header .nav-links{
+        display:none;
+      }
+
+      .menu-btn{
+        display:inline-flex;
+      }
+
+      .mobile-nav{
+        display:none;
+        position:absolute;
+        left:0;
+        right:0;
+        top:100%;
+        background:rgba(255,255,255,.96);
+        border-bottom:1px solid var(--line);
+        padding:14px 5%;
+        box-shadow:0 14px 30px rgba(0,0,0,.06);
+      }
+
+      .mobile-nav.open{
+        display:grid;
+        gap:14px;
+      }
+
+      .mobile-nav a{
+        padding:12px 14px;
+        border-radius:12px;
+        background:#f8fbff;
+        font-weight:600;
+      }
+
+      .mobile-nav a:hover{
+        transform:translateX(4px);
+        background:#eaf3ff;
+      }
+
+      .trust-grid,.features{
+        grid-template-columns:1fr;
+      }
+
+      section{
+        padding:74px 0;
+      }
+
+      .hero{
+        padding-top:112px;
+      }
+
+      .cta{
+        flex-direction:column;
+      }
+
+      .btn,.btn2{
+        width:100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="topbar">
+    <div class="wrap nav">
+      <div class="brand">
+        <img src="WhatsApp-Image-2026-01-13-at-4.01.02-PM.jpg" alt="Lalitha logo" class="brand-logo">
+        <div class="brand-text">
+          <div class="company-name">LALITHA PIPE INDUSTRIES</div>
+          <div class="tagline">Premium Blue Casing Pipes</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span></button>
+    </div>
+
+    <div class="mobile-nav wrap" id="mobileNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Premium Blue Casing Threaded Pipes</div>
+        <h1>GREAT CHOICES GIVE MORE PROFITABILITY</h1>
+        <p>We manufacture durable blue casing threaded pipes designed for long life, borewell strength, and a reliable finish that reflects true industrial quality.</p>
+        <div class="cta">
+          <a class="btn" href="#products">Explore Products</a>
+          <a class="btn2" href="#contact">Request Quote</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://imgs.search.brave.com/FjnYFljYx47Xrq7abJsbfVLhnvSUYRWjdpupzsPsbcU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/amtjZW1lbnQuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI2/LzAzLzI5My1Cb3Jl/d2VsbC0xMDI0eDY4/My53ZWJw" alt="Blue casing pipe showcase">
+        <div class="hero-card-body">
+          <h3>Trusted Borewell Solutions</h3>
+          <p>High-strength pipes with a premium blue finish, built for dependable field performance and clean presentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item"><h2><span class="count" data-target="20">0</span>+</h2><p>Years Experience</p></div>
+      <div class="trust-item"><h2><span class="count" data-target="1000">0</span>+</h2><p>Happy Customers</p></div>
+      <div class="trust-item"><h2><span class="count" data-target="24">0</span>/7</h2><p>Support</p></div>
+      <div class="trust-item"><h2><span class="count" data-target="100">0</span>%</h2><p>Quality Focus</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>About Us</h2>
+        <p>LALITHA PIPE INDUSTRIES focuses on premium manufacturing standards, cleaner finishes, and reliable products for borewell applications.</p>
+      </div>
+      <div class="about">
+        <div class="about-media panel"><img src="https://imgs.search.brave.com/D2pECSvcrnszJpgG1pLJjglc5Q_4j84xSTuCZpZqlTU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hcXVh/dGhlcm0uY29tL3dw/LWNvbnRlbnQvdGhl/bWVzL0FxdWF0aGVy/bS9pbWcvZGVzaWdu/LXdpdGgtYmx1ZS0x/LmpwZw" alt="Pipe manufacturing"></div>
+        <div class="about-copy panel">
+          <h3>Built with precision</h3>
+          <p>We manufacture premium blue casing threaded pipes using modern machinery, disciplined quality checks, and a process designed for consistency, durability, and clean industrial presentation.</p>
+          <div class="chips">
+            <span class="chip">Durable Finish</span>
+            <span class="chip">Threaded Design</span>
+            <span class="chip">Borewell Use</span>
+            <span class="chip">Quality Control</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Our Products</h2>
+        <p>A more official catalog-style showcase with strong visuals, product labeling, and premium hover effects.</p>
+      </div>
+      <div class="products">
+        <div class="product-card">
+          <span class="tag">Best Seller</span>
+          <img src="https://imgs.search.brave.com/jGtEoHeqGdb0ObfsEcR_NqO2_m3vmP1kz-H5aUb0zbg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9BTkRST0lEL0Rl/ZmF1bHQvMjAyMi8x/MS9JWi9OVi9HWi8x/MTMyNDQyNzAvcHJv/ZHVjdC1qcGVnLTEw/MDB4MTAwMC5qcGc" alt="5 inch pipe">
+          <div class="product-body">
+            <h3>5 Inch Blue Casing Pipe</h3>
+            <p>Heavy-duty threaded casing pipe for borewell applications with dependable strength and a premium finish.</p>
+            <div class="specs"><span class="spec">Threaded</span><span class="spec">Heavy Duty</span><span class="spec">Borewell</span></div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="tag">Popular</span>
+          <img src="https://imgs.search.brave.com/bzprNmZE2AgoQY3sKQGMiNqVUo3R2gKxmhC7VGp925g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9TRUxMRVIvRGVm/YXVsdC8yMDIwLzEx/L0hPL1BSL1hZLzQw/MTg0OTY2LzgtaW5j/aC1wdmMtYmx1ZS1j/YXNpbmctcGlwZXMt/NTAweDUwMC5qcGc" alt="6 inch pipe">
+          <div class="product-body">
+            <h3>6 Inch Blue Casing Pipe</h3>
+            <p>Excellent strength, smooth finish, and stable performance for deeper installations and consistent use.</p>
+            <div class="specs"><span class="spec">Precision</span><span class="spec">Durable</span><span class="spec">Industrial Grade</span></div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="tag">Reliable</span>
+          <img src="https://imgs.search.brave.com/EHRvHSn62TcPMLdHg47SBL77CoHkQAXmeG-HXdw0zdc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcx/LmV4cG9ydGVyc2lu/ZGlhLmNvbS9wcm9k/dWN0X2ltYWdlcy9i/Yy1mdWxsLzIwMjUv/MS8xNDIzNjc3My9j/YXNpbmctcGlwLTE3/MzcwMDA2NDVfNzc3/NTIzMV8yMzMzMzk2/LmpwZw" alt="7 inch pipe">
+          <div class="product-body">
+            <h3>7 Inch Blue Casing Pipe</h3>
+            <p>Engineered for maximum reliability in demanding borewell installation environments with consistent quality.</p>
+            <div class="specs"><span class="spec">Reliable</span><span class="spec">Deep Bore</span><span class="spec">Strong Build</span></div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="tag">Premium</span>
+          <img src="https://imgs.search.brave.com/3OfdIB8ZXTFYol8NG8TOQtmIXRFGDXlj8Tds-Vt5q4A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jcGlt/Zy50aXN0YXRpYy5j/b20vMTA3MjY3OTEv/Yi80L1BWQy1XZWxs/LUNhc2luZy1QaXBl/Li5qcGc" alt="8 inch pipe">
+          <div class="product-body">
+            <h3>8 Inch Blue Casing Pipe</h3>
+            <p>Built for demanding borewell installations with a strong industrial appearance and premium presentation.</p>
+            <div class="specs"><span class="spec">Premium Finish</span><span class="spec">High Strength</span><span class="spec">Large Diameter</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Why Choose Us</h2>
+        <p>Designed to look more official with a stronger trust signal and cleaner business presentation.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h4>Modern Machinery</h4>
+          <p>We use a manufacturing approach focused on repeatable output, better finish, and dependable pipe quality.</p>
+        </div>
+        <div class="feature">
+          <h4>Quality Control</h4>
+          <p>Every product is checked for consistency, durability, and the polished look expected from a serious industrial brand.</p>
+        </div>
+        <div class="feature">
+          <h4>Customer Support</h4>
+          <p>Responsive communication helps customers get product information, pricing, and order assistance quickly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specs">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Technical Specifications</h2>
+        <p>A clean product table helps the page feel more professional and useful for buyers.</p>
+      </div>
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Type</th>
+            <th>Use</th>
+            <th>Finish</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>5 Inch</td><td>140mm Threaded Blue Casing Pipe</td><td>Borewell Installation</td><td>Premium Blue</td></tr>
+          <tr><td>6 Inch</td><td>165mm Threaded Blue Casing Pipe</td><td>Deep Borewell Use</td><td>Industrial Finish</td></tr>
+          <tr><td>7 Inch</td><td>175mm Heavy Duty Casing Pipe</td><td>High Strength Applications</td><td>Durable Coating</td></tr>
+          <tr><td>8 Inch</td><td>200mm Premium Blue Casing Pipe</td><td>Large Borewell Projects</td><td>Polished Blue Finish</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Factory Gallery</h2>
+        <p>NEW PLACES SPEAKS LOUDER SOMETIMES</p>
+      </div>
+      <div class="gallery">
+        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFUl2NULB6yQ7YWa8Wlro_rTTN3m4yp7f4M8wR3NVzrqlVou8EF_FGFhrw7BVteegNDuuK-aW-Hz9mOyH0zOB9iXTvqnNO39luFLpDRaoZL4mlLzqYmCzN207yDtQLPaFwlvGmbXDVSmDg1=s1360-w1360-h1020-rw" alt="Factory view 1"></div>
+        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFdW7FbH65J4LOgmTxfJL8CNn_ozPd6vqDoKv6S8K0cxnBWKxOOn8LHTahfrA3671YF3pkNJnezlRRul5yx7FSSs3cIkl84fJTzfTnMolr9Oy3aN3ModAW--qiDWmia6B41Bee1pR37heU=s1360-w1360-h1020-rw" alt="Factory view 2"></div>
+        <div class="gallery-item"><img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHHM0Le-4RBsz_v8NIyqybm_lEaqgeQNJQQQ90yARNT6QZEcvwYoQe3iEMhG9ah6I7a-uQLnZa73bgBG85tntOJxrE0jD_s1e7dKYckmEbUwg07o3Ej9_raA7pvbAn1jp-weN61jM0YJ7TR=s1360-w1360-h1020-rw" alt="Factory view 3"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Contact Us</h2>
+        <p>Fill the form and open WhatsApp with your enquiry message instantly.</p>
+      </div>
+      <div class="contact">
+        <div class="contact-media panel">
+          <img src="https://imgs.search.brave.com/9f1lkDVttTCBUkmNE-R9CZhHxf1NWTdCGZ3BTpjp4p4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdDUu/ZGVwb3NpdHBob3Rv/cy5jb20vMTA5MDIx/MC83MTk3MC9pLzQ1/MC9kZXBvc2l0cGhv/dG9zXzcxOTcwMjA4/Mi1zdG9jay1waG90/by1zdGFja2VkLXBv/bHltZXItY2FzaW5n/LXBpcGUtYm9yZXdl/bGwuanBn" alt="Pipe contact image">
+        </div>
+        <div class="contact-copy panel">
+          <h3>LALITHA PIPE INDUSTRIES</h3>
+          <p>Manufacturers of premium blue casing threaded pipes for borewell applications.</p>
+          <div class="line"></div>
+          <p>📍 Andhra Pradesh, India</p>
+          <p>📞 +91 9849334999</p>
+          <p>✉ <a href="mailto:lalithapipeindustries@gmail.com" class="email-link">lalithapipeindustries@gmail.com</a></p>
+          <div class="line"></div>
+          <form id="contactForm" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <textarea name="message" rows="5" placeholder="Message" required></textarea>
+            <button type="button" class="submit" id="waSubmit">Send to WhatsApp</button>
+            <p id="formStatus" style="margin-top:10px;font-weight:600;"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a class="whatsapp" id="floatingWa" target="_blank" rel="noopener" aria-label="WhatsApp">☎</a>
+
+  <footer>© 2026 LALITHA PIPE INDUSTRIES | Premium Blue Casing Pipe Manufacturer</footer>
+
+  <script>
+    const header = document.getElementById('topbar');
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    const contactForm = document.getElementById('contactForm');
+    const waSubmit = document.getElementById('waSubmit');
+    const formStatus = document.getElementById('formStatus');
+    const floatingWa = document.getElementById('floatingWa');
+    const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav a');
+    const sections = document.querySelectorAll('section[id]');
+    const heroCard = document.querySelector('.hero-card');
+    const hero = document.querySelector('.hero');
+    const WHATSAPP_NUMBER = '919849334999';
+
+    const counters = document.querySelectorAll('.count');
+    let countersStarted = false;
+
+    function animateCounters() {
+      if (countersStarted) return;
+      countersStarted = true;
+
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const duration = 1200;
+        const start = performance.now();
+
+        const tick = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          counter.textContent = Math.floor(progress * target).toLocaleString();
+
+          if (progress < 1) {
+            requestAnimationFrame(tick);
+          } else {
+            counter.textContent = target.toLocaleString();
+          }
+        };
+
+        requestAnimationFrame(tick);
+      });
+    }
+
+    function getValues() {
+      return {
+        name: contactForm.querySelector('[name="name"]').value.trim(),
+        email: contactForm.querySelector('[name="email"]').value.trim(),
+        phone: contactForm.querySelector('[name="phone"]').value.trim(),
+        message: contactForm.querySelector('[name="message"]').value.trim()
+      };
+    }
+
+    function buildWhatsApp() {
+      const v = getValues();
+      const text = encodeURIComponent(
+        `Hello LALITHA PIPE INDUSTRIES,\n\n` +
+        `I want to send an enquiry.\n\n` +
+        `Name: ${v.name}\n` +
+        `Email: ${v.email}\n` +
+        `Phone: ${v.phone}\n` +
+        `Message: ${v.message}\n`
+      );
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+    }
+
+    function updateWhatsAppLinks() {
+      const url = buildWhatsApp();
+      floatingWa.href = url;
+      waSubmit.dataset.url = url;
+    }
+
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    menuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    mobileNav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => mobileNav.classList.remove('open'));
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.panel, .product-card, .feature, .gallery-item, .trust-item, .section-head').forEach(el => {
+      el.classList.add('reveal');
+      revealObserver.observe(el);
+    });
+
+    const trustSection = document.querySelector('.trust');
+    if (trustSection) {
+      const trustObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounters();
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.35 });
+
+      trustObserver.observe(trustSection);
+    }
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
+        }
+      });
+    }, { threshold: 0.35 });
+
+    sections.forEach(sec => sectionObserver.observe(sec));
+
+    if (hero && heroCard) {
+      hero.addEventListener('mousemove', (e) => {
+        const x = (e.clientX / window.innerWidth - 0.5) * 18;
+        const y = (e.clientY / window.innerHeight - 0.5) * 12;
+        heroCard.style.transform = `perspective(1200px) rotateY(${-x}deg) rotateX(${y}deg) translateY(-4px)`;
+      });
+
+      hero.addEventListener('mouseleave', () => {
+        heroCard.style.transform = 'perspective(1200px) rotateY(-8deg) rotateX(0deg)';
+      });
+    }
+
+    if (contactForm) {
+      contactForm.addEventListener('input', updateWhatsAppLinks);
+      updateWhatsAppLinks();
+
+      waSubmit.addEventListener('click', () => {
+        const v = getValues();
+        if (!v.name || !v.email || !v.phone || !v.message) {
+          formStatus.style.color = '#d12b2b';
+          formStatus.textContent = 'Please fill all fields before opening WhatsApp.';
+          return;
+        }
+        window.open(buildWhatsApp(), '_blank', 'noopener');
+      });
+    }
+  </script>
+</body>
+</html>
